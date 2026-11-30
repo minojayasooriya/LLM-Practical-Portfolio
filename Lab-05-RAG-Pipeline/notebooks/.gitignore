@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+rag_env/
+chroma_db/
+uploaded_pdfs/
+venv/
+.venv/
